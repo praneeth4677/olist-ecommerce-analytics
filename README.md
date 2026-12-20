@@ -69,9 +69,7 @@ Expected row counts after loading: dim_date 791, dim_customers 99,441, dim_selle
 ### SQL test status
 | Database | Status |
 |---|---|
-| SQLite 3.45 | Schema, load and all 11 queries run; results match the Python notebooks |
 | MySQL 8.0 | Schema, load (strict mode) and all 11 queries run; all 11 results identical to SQLite. MySQL 5.7 is not supported (no window functions) |
-| SQL Server 2017+ | **Not run on a real server.** Syntax-checked only; handled by hand: `TOP` vs `LIMIT`, integer `AVG`, no `GROUP BY 1`, text staging tables. Verify revenue 13,494,400.74, 305 sellers = 67.4% and 2,888 repeat customers after running |
 
 ## Limitations
 - One marketplace sample; the findings describe this data, not e-commerce in general.
